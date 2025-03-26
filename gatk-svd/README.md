@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 ## 📂 Pipelines in this repo
 
 - `gatk-svd/` – GATK best-practices pipeline for somatic short variant discovery (SNPs and INDELs)
