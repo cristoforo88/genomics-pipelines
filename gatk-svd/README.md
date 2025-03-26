@@ -54,7 +54,7 @@ nextflow pull cristoforo88/genomics-pipelines
 ```bash
 nextflow run cristoforo88/genomics-pipelines -main-script gatk-svd/main.nf \
   --project_dir /home/clonevo-cgrasso/biobank \
-  --samplesheet /home/clonevo-cgrasso/biobank/20241105_samplesheet_vcf.tsv \
+  --samplesheet /home/clonevo-cgrasso/biobank/samplesheet.tsv \
   --normal_available true \
   --nf_gatk_dir /home/clonevo-cgrasso/biobank/nf_gatk \
   --singularity_bind_path /home/clonevo-cgrasso/,/scratch,/project
