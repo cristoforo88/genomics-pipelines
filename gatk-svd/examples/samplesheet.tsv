@@ -1,14 +1,4 @@
-process	donor	vcf_output_file	tumor_bam_files	normal_bam_files	tumor_sample_names	normal_sample_names
-1	s1058_npm1	s1058_npm1	../bam/s1058_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s1058_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s1058_cr_q20_srt_mdup_RG_BSQR.bam	s1058_dx s1058_rl	s1058_cr
-1	s106_npm1	s106_npm1	../bam/s106_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s106_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s106_cr_q20_srt_mdup_RG_BSQR.bam	s106_dx s106_rl	s106_cr
-1	s110_npm1	s110_npm1	../bam/s110_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s110_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s110_cr_q20_srt_mdup_RG_BSQR.bam	s110_dx s110_rl	s110_cr
-1	s493_npm1	s493_npm1	../bam/s493_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s493_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s493_cr_q20_srt_mdup_RG_BSQR.bam	s493_dx s493_rl	s493_cr
-1	s6048_npm1	s6048_npm1	../bam/s6048_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s6048_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s6048_cr_q20_srt_mdup_RG_BSQR.bam	s6048_dx s6048_rl	s6048_cr
-1	s728_npm1	s728_npm1	../bam/s728_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s728_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s728_cr_q20_srt_mdup_RG_BSQR.bam	s728_dx s728_rl	s728_cr
-1	s292_flt3	s292_flt3	../bam/s292_flt3_dx_q20_srt_mdup_RG_BSQR.bam ../bam/s292_flt3_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s292_flt3_cr_q20_srt_mdup_RG_BSQR.bam	s292_flt3_dx s292_flt3_rl	s292_flt3_cr
-1	s7_npm1	s7_npm1_dx_vs_rl	../bam/s7_dx_q20_srt_mdup_RG_BSQR.bam	../bam/s7_rl_q20_srt_mdup_RG_BSQR.bam	s7_dx	s7_rl
-1	s7_npm1	s7_npm1_rl_vs_dx	../bam/s7_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s7_dx_q20_srt_mdup_RG_BSQR.bam	s7_rl	s7_dx
-1	s1299_npm1	s1299_npm1_dx_vs_rl	../bam/s1299_dx_q20_srt_mdup_RG_BSQR.bam	../bam/s1299_rl_q20_srt_mdup_RG_BSQR.bam	s1299_dx	s1299_rl
-1	s1299_npm1	s1299_npm1_rl_vs_dx	../bam/s1299_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s1299_dx_q20_srt_mdup_RG_BSQR.bam	s1299_rl	s1299_dx
-1	s2979_npm1	s2979_npm1_dx_vs_rl	../bam/s2979_dx_q20_srt_mdup_RG_BSQR.bam	../bam/s2979_rl_q20_srt_mdup_RG_BSQR.bam	s2979_dx	s2979_rl
-1	s2979_npm1	s2979_npm1_rl_vs_dx	../bam/s2979_rl_q20_srt_mdup_RG_BSQR.bam	../bam/s2979_dx_q20_srt_mdup_RG_BSQR.bam	s2979_rl	s2979_dx
+process	patient_id	library_id	bam_file	type
+1	PMCID221AAQ	PMGBM334AAD_PMCRZ091MDU_27598D	WES/tumor/updated/PMGBM334AAD_PMCRZ091MDU_27598D_updated.bam	tumor
+1	PMCID221AAQ	PMGBM757AAL_PMCRZ949GNW_27598R	WES/tumor/updated/PMGBM757AAL_PMCRZ949GNW_27598R_updated.bam	tumor
+1	PMCID221AAQ	PMGBM328AAD_PMCRZ022CXV_27598N	WES/normal/updated/PMGBM328AAD_PMCRZ022CXV_27598N_updated.bam	normal
