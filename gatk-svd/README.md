@@ -45,7 +45,7 @@ providers {
 ```
 
 
-# Grab the pipeline from gitlab
+# Grab the pipeline from github
 ```bash
 nextflow pull cristoforo88/genomics-pipelines
 ```
