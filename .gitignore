@@ -1,0 +1,35 @@
+# --------------------
+# Nextflow
+# --------------------
+.nextflow/
+work/
+trace.txt
+timeline.html
+report.html
+*.log
+
+# --------------------
+# Genomics files
+# --------------------
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.tbi
+
+# --------------------
+# GRIDSS / SV tools
+# --------------------
+*.assembly.bam
+*.gridss.*
+*.sv.bed
+*.breakpoint.bed
+
+# --------------------
+# General
+# --------------------
+.DS_Store
+*.tmp
+*.swp
