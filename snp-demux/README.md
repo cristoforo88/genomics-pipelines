@@ -3,7 +3,7 @@ Nextflow pipeline to demultiplex single cell data based on known SNPs. The pipel
 
 ## Pulling the pipeline from Gitlab
 ```bash
-nextflow pull https://gitlab.com/nf-pipelines/snp-demux
+nextflow pull https://github.com/cristoforo88/genomics-pipelines.git
 ```
 
 # Samplesheets
