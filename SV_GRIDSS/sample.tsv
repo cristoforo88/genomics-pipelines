@@ -1,0 +1,8 @@
+case_id	tumor_cram	normal_cram
+27343	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMABM000IDZ_PMCRZ267VEA_27343_tumor_WGS.sorted.bam	NA
+27402	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMABM000IHG_PMCRZ551BUC_27402_tumor_WGS.sorted.bam	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM709AAC_PMCRZ117GGV_27402_normal_WGS.sorted.bam
+27461	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM871AAC_PMCRZ777DAP_27461_tumor_WGS.sorted.bam	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM856AAC_PMCRZ422WRD_27461_normal_WGS.sorted.bam
+27792	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM985AAD_PMCRZ657JAX_27792_tumor_WGS.sorted.bam	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM142AAE_PMCRZ077RNG_27792_normal_WGS.sorted.bam
+27860	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM300AAE_PMCRZ136GJZ_27860_tumor_WGS.sorted.bam	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMGBM304AAE_PMCRZ761TBT_27860_normal_WGS.sorted.bam
+22876	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMRBM000CBU_PMCRZ572XCP_22876_tumor_WGS.sorted.bam	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMRBM000CAZ_PMCRZ480YAW_22876_normal_WGS.sorted.bam
+23409	/project/clonevo/Share/cgrasso/biobank/WGS/BAM/PMRBM000CCG_PMCRZ276DRS_23409_tumor_WGS.sorted.bam	NA
